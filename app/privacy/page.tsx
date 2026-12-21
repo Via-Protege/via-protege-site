@@ -32,11 +32,11 @@ export default function Privacy() {
           <h2>Client data</h2>
           <p>
             During an engagement, you own your data, passwords and keys. We access only what the work requires, with
-            your permission, and return or securely delete it when we&apos;re done. Engagement-specific terms are set out
+            your permission, and return or delete it when the engagement ends, unless the law requires us to keep it. Engagement-specific terms are set out
             in writing before any work begins.
           </p>
           <h2>Your choices</h2>
-          <p>You can ask us to show, correct or delete any information we hold about you at any time.</p>
+          <p>You can ask us to show, correct or delete information we hold about you at any time, subject to records we&apos;re legally required to keep (such as invoices and tax records).</p>
           <h2>Contact</h2>
           <p>
             Questions about privacy: {site.email ? <a href={`mailto:${site.email}`}>{site.email}</a> : "contact details coming soon"}.

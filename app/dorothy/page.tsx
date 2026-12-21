@@ -20,12 +20,12 @@ export default function Dorothy() {
         <div className="wrap prose">
           <h2>Defensive Operations of Risk Ordinance with Threat Hunting for You</h2>
           <p>
-            Dorothy is Via Protego&apos;s AI security guide. Ask her anything, from &ldquo;is this email a scam?&rdquo; to
-            &ldquo;how do I lock down my router?&rdquo;, and she answers calmly, in plain language, with steps you can
-            actually follow.
+            Dorothy is the AI security guide Via Protego is building. She&apos;s designed to take questions like
+            &ldquo;is this email a scam?&rdquo; or &ldquo;how do I lock down my router?&rdquo; and answer calmly, in
+            plain language, with steps you can actually follow.
           </p>
           <ul className="checks">
-            <li>Defensive guidance only. Dorothy never helps attack anyone.</li>
+            <li>Defensive guidance only. Dorothy will never help attack anyone.</li>
             <li>Explains every technical term the first time she uses it.</li>
             <li>Honest about uncertainty, and tells you how to check the facts yourself.</li>
             <li>Never pretends to be human.</li>

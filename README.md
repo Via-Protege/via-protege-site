@@ -28,7 +28,11 @@ npm run build   # static site in out/
 
 **Vercel:** import this repo at vercel.com/new, keep the defaults, deploy. Then go to Settings → Domains, add your domain, and copy the DNS records it shows into your domain registrar.
 
-**Cloudflare Pages:** connect the repo. Set the build command to `npm run build` and the output folder to `out`. Then add your custom domain.
+**Cloudflare Pages:** connect the repo. Set the build command to `npm run build`, the output folder to `out`, and the environment variable `NODE_VERSION=22`. Then add your custom domain.
+
+## Privacy page
+
+The privacy page says the site has no analytics or tracking. If you turn on Vercel Analytics, Cloudflare Web Analytics or similar, update `app/privacy/page.tsx` first.
 
 ## Copy rules
 

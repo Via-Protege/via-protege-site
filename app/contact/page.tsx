@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ContactLink } from "@/components/ContactLink";
+import { telHref } from "@/lib/format.mjs";
 import { hasContact, site } from "@/site.config";
 
 export const metadata: Metadata = {
@@ -22,7 +23,7 @@ export default function Contact() {
           {hasContact() ? (
             <ul className="contact-list">
               <li><strong>Email</strong> <a href={`mailto:${site.email}`}>{site.email}</a></li>
-              {site.phone && <li><strong>Phone</strong> <a href={`tel:${site.phone.replace(/[^\d+]/g, "")}`}>{site.phone}</a></li>}
+              {site.phone && <li><strong>Phone</strong> <a href={telHref(site.phone)}>{site.phone}</a></li>}
               {site.serviceArea && <li><strong>Service area</strong> {site.serviceArea}</li>}
             </ul>
           ) : (
@@ -34,11 +35,18 @@ export default function Contact() {
             <li>What&apos;s worrying you, or what&apos;s already happened</li>
             <li>The best way and time to reach you</li>
           </ul>
-          <p>
-            <strong>Something happening right now?</strong> Put &ldquo;URGENT&rdquo; in the subject. Meanwhile, disconnect
-            the affected device from the internet, but don&apos;t turn it off or delete anything. That evidence helps us help you.
-          </p>
-          <ContactLink subject="Free consultation request">Email us</ContactLink>
+          {hasContact() && (
+            <>
+              <h2>Something happening right now?</h2>
+              <p>
+                If money was taken, call your bank now. If anyone&apos;s safety is at risk, call 911. Then email us with
+                &ldquo;URGENT&rdquo; in the subject. Meanwhile, disconnect the affected device from the internet, but
+                don&apos;t turn it off or delete anything, because that evidence helps us help you. We reply as soon as we
+                can, but we can&apos;t guarantee response times.
+              </p>
+              <ContactLink subject="Free consultation request">Email us</ContactLink>
+            </>
+          )}
         </div>
       </section>
     </>

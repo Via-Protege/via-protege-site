@@ -12,7 +12,7 @@ const PILLARS = [
   ["We teach, not just protect", "Workshops, talks and plain explanations that leave people more capable."],
   ["Truth over ego", "If we don't know, we say so. If we're wrong, we correct it openly."],
   ["Forward thinking", "We watch where threats are heading so you're ready before they arrive."],
-  ["No master but the client", "Our loyalty is to the people we protect. No hidden agendas and no back doors."],
+  ["No master but the client", "Our loyalty is to our clients, within the law. No hidden agendas and no back doors."],
 ];
 
 export default function About() {
@@ -31,7 +31,7 @@ export default function About() {
           <p>
             Most security help is built for big companies: expensive, full of jargon, and sold with fear. Via Protego
             LLC exists for everyone else: homeowners, families, small-business owners and developers who deserve
-            enterprise-grade protection without the condescension.
+            the same quality of protection without the condescension.
           </p>
           <p>
             We offer defensive security consulting, incident response, and secure AI, application and web

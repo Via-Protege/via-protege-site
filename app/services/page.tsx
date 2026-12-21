@@ -15,7 +15,7 @@ const SERVICES = [
   {
     id: "incident", title: "Incident response", who: "When something has already gone wrong",
     text: "A hacked account, a suspicious email you clicked, ransomware, an unknown device on your network. We help you contain it calmly and recover.",
-    items: ["Fast triage and a clear first-steps plan", "Account and device recovery", "Find out what happened and close the gap", "Prevention steps so it doesn't happen again"],
+    items: ["Triage and a clear first-steps plan", "Account and device recovery", "Find out what happened and close the gap", "Prevention steps so it doesn't happen again"],
   },
   {
     id: "development", title: "Secure web & app development", who: "Businesses and developers",
@@ -36,14 +36,14 @@ export default function Services() {
         <div className="wrap">
           <p className="eyebrow">Services</p>
           <h1>Protection you can understand</h1>
-          <p>Every engagement starts with a free consultation. We quote each project up front, so there are no surprises.</p>
+          <p>Every engagement starts with a free consultation. We quote each project up front, or give a clear estimate when the scope isn&apos;t known yet, so there are no surprises.</p>
         </div>
       </section>
       <section className="section">
         <div className="wrap grid">
           {SERVICES.map((s) => (
             <article className="card" id={s.id} key={s.id}>
-              <p className="eyebrow" style={{ color: "var(--muted)", marginBottom: 0 }}>{s.who}</p>
+              <p className="eyebrow card-eyebrow">{s.who}</p>
               <h2 style={{ fontSize: "1.5rem" }}>{s.title}</h2>
               <p>{s.text}</p>
               <ul className="checks">{s.items.map((i) => <li key={i}>{i}</li>)}</ul>
