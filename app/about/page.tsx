@@ -1,0 +1,57 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "About",
+  description: "Via Protego LLC is a defensive security, incident response and secure development firm guided by seven pillars, starting with defend, never attack.",
+};
+
+const PILLARS = [
+  ["Defend, never attack", "Defensive work only. We assess a system only with its owner's written permission, and we never build offensive tools."],
+  ["Power belongs to the people", "Protection for households and small businesses, not just big budgets. You own your data and your keys."],
+  ["Radical openness", "We share playbooks, explain our reasoning and show our work."],
+  ["We teach, not just protect", "Workshops, talks and plain explanations that leave people more capable."],
+  ["Truth over ego", "If we don't know, we say so. If we're wrong, we correct it openly."],
+  ["Forward thinking", "We watch where threats are heading so you're ready before they arrive."],
+  ["No master but the client", "Our loyalty is to the people we protect. No hidden agendas and no back doors."],
+];
+
+export default function About() {
+  return (
+    <>
+      <section className="page-head">
+        <div className="wrap">
+          <p className="eyebrow">About Via Protego</p>
+          <h1>Defense for the people</h1>
+          <p>Via Protego is Latin for &ldquo;the way of protection.&rdquo; We believe everyone deserves to be safe, and that safety should never be gatekept.</p>
+        </div>
+      </section>
+      <section className="section">
+        <div className="wrap prose">
+          <h2>Why we exist</h2>
+          <p>
+            Most security help is built for big companies: expensive, full of jargon, and sold with fear. Via Protego
+            LLC exists for everyone else: homeowners, families, small-business owners and developers who deserve
+            enterprise-grade protection without the condescension.
+          </p>
+          <p>
+            We offer defensive security consulting, incident response, and secure AI, application and web
+            development. Every engagement follows the same promise: we inform, we never terrorize, and we leave you
+            more capable than we found you.
+          </p>
+        </div>
+      </section>
+      <section className="section band-dark">
+        <div className="wrap">
+          <div className="section-head">
+            <p className="eyebrow">Our principles</p>
+            <h2>The Seven Pillars</h2>
+            <p>These aren&apos;t slogans. They decide what work we take, how we do it, and what we refuse.</p>
+          </div>
+          <ol className="pillars">
+            {PILLARS.map(([t, d]) => <li key={t}><strong>{t}</strong>{d}</li>)}
+          </ol>
+        </div>
+      </section>
+    </>
+  );
+}
