@@ -1,52 +1,49 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ContactLink } from "@/components/ContactLink";
+import { Logo } from "@/components/Logo";
+import { PathPicker } from "@/components/PathPicker";
 
 export const metadata: Metadata = {
   title: { absolute: "Via Protego — The Way of Protection" },
   description: "Calm, plain-spoken defensive security for homes, families, small businesses and developers. Book a free consultation.",
 };
 
-const PATHS = [
-  { icon: "H", title: "Home & family", text: "Your Wi-Fi, devices, accounts and kids' gadgets, set up safely and explained in plain words. No jargon, no scare tactics.", href: "/services/#checkups" },
-  { icon: "B", title: "Small business", text: "Protect the systems your business runs on, from email and payments to customer data, without an enterprise budget.", href: "/services/#checkups" },
-  { icon: "D", title: "Developers", text: "Secure web and app development, code review and safer AI features, built in from the start instead of patched on later.", href: "/services/#development" },
-];
-
 export default function Home() {
   return (
     <>
       <section className="hero">
-        <div className="wrap">
-          <p className="eyebrow">Via Protego · Defense for the people</p>
-          <h1>The Way of Protection.</h1>
-          <p className="lede">
-            The same defensive practices big companies rely on, made for ordinary people: homeowners, families, small businesses and
-            developers. We explain everything, we never use fear, and you stay in control of your data and keys.
-          </p>
-          <div className="hero-actions">
-            <ContactLink subject="Free consultation request">Book a free consultation</ContactLink>
-            <Link className="button-ghost" href="/services/">See our services</Link>
+        <div className="wrap hero-layout">
+          <div>
+            <p className="eyebrow">Via Protego · Defense for the people</p>
+            <h1>The Way of Protection.</h1>
+            <p className="lede">
+              The same defensive practices big companies rely on, made for ordinary people: homeowners, families, small businesses and
+              developers. We explain everything, we never use fear, and you stay in control of your data and keys.
+            </p>
+            <div className="hero-actions">
+              <a className="button" href="#start">Find your starting point</a>
+              <Link className="button-ghost" href="/services/">See our services</Link>
+            </div>
+            <ol className="steps">
+              <li><a href="#start"><span>1</span>Pick what fits</a></li>
+              <li><Link href="/services/"><span>2</span>See the work</Link></li>
+              <li><Link href="/contact/"><span>3</span>Book a free talk</Link></li>
+            </ol>
+          </div>
+          <div className="hero-mark" aria-hidden="true">
+            <Logo size={168} />
           </div>
         </div>
       </section>
 
-      <section className="section">
+      <section className="section" id="start">
         <div className="wrap">
           <div className="section-head">
             <h2>Who we protect</h2>
-            <p>Safety shouldn&apos;t be sold only to those who can afford it. Pick the path that sounds like you.</p>
+            <p>Safety shouldn&apos;t be sold only to those who can afford it. Pick the path that sounds like you. The details switch right here.</p>
           </div>
-          <div className="grid">
-            {PATHS.map((p) => (
-              <article className="card" key={p.title}>
-                <div className="card-icon" aria-hidden="true">{p.icon}</div>
-                <h3>{p.title}</h3>
-                <p>{p.text}</p>
-                <Link className="card-foot" href={p.href}>How we help →</Link>
-              </article>
-            ))}
-          </div>
+          <PathPicker />
         </div>
       </section>
 
@@ -74,7 +71,7 @@ export default function Home() {
               guide we&apos;re building. She&apos;ll answer your questions in plain language and walk you through what to do next.
             </p>
           </div>
-          <Link className="button" href="/dorothy/">Learn about Dorothy</Link>
+          <Link className="button" href="/dorothy/#sample">Try a sample question</Link>
         </div>
       </section>
 

@@ -8,7 +8,7 @@ export function Footer() {
         <p className="footer-brand">{site.legalName} · {site.tagline}</p>
         <p>We watch. We teach. We defend.</p>
         <p className="footer-links">
-          <Link href="/privacy/">Privacy</Link> · <Link href="/contact/">Contact</Link> · © {new Date().getFullYear()} {site.legalName}
+          <Link href="/privacy/">Privacy</Link> · <Link href="/contact/">Contact</Link> · <a href="#main">Back to top</a> · © {new Date().getFullYear()} {site.legalName}
         </p>
       </div>
     </footer>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ContactLink } from "@/components/ContactLink";
+import { SampleChat } from "@/components/SampleChat";
 
 export const metadata: Metadata = {
   title: "Dorothy",
@@ -30,6 +31,9 @@ export default function Dorothy() {
             <li>Honest about uncertainty, and tells you how to check the facts yourself.</li>
             <li>Never pretends to be human.</li>
           </ul>
+          <h2>Try a sample question</h2>
+          <p>These replies are examples of the tone we&apos;re writing. Dorothy is not available yet, and nothing you select here is sent anywhere.</p>
+          <SampleChat />
           <p>Dorothy is in development and not yet open to the public. Join the early-access list to be among the first to try her.</p>
           <ContactLink subject="Dorothy early access">Request early access</ContactLink>
         </div>

@@ -1,12 +1,6 @@
 import Link from "next/link";
 import { Logo } from "./Logo";
-
-const NAV = [
-  { href: "/services/", label: "Services" },
-  { href: "/dorothy/", label: "Dorothy" },
-  { href: "/about/", label: "About" },
-  { href: "/contact/", label: "Contact" },
-];
+import { NavLinks } from "./NavLinks";
 
 export function Header() {
   return (
@@ -17,11 +11,7 @@ export function Header() {
           <span className="brand-name">Via Protego</span>
         </Link>
         <nav aria-label="Main">
-          <ul className="nav">
-            {NAV.map((n) => (
-              <li key={n.href}><Link href={n.href}>{n.label}</Link></li>
-            ))}
-          </ul>
+          <NavLinks />
         </nav>
       </div>
     </header>

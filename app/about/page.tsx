@@ -45,10 +45,17 @@ export default function About() {
           <div className="section-head">
             <p className="eyebrow">Our principles</p>
             <h2>The Seven Pillars</h2>
-            <p>These aren&apos;t slogans. They decide what work we take, how we do it, and what we refuse.</p>
+            <p>These aren&apos;t slogans. They decide what work we take, how we do it, and what we refuse. Open any pillar to read it.</p>
           </div>
           <ol className="pillars">
-            {PILLARS.map(([t, d]) => <li key={t}><strong>{t}</strong>{d}</li>)}
+            {PILLARS.map(([title, detail], index) => (
+              <li key={title}>
+                <details open={index === 0}>
+                  <summary>{title}</summary>
+                  <p>{detail}</p>
+                </details>
+              </li>
+            ))}
           </ol>
         </div>
       </section>

@@ -35,6 +35,17 @@ export default function Contact() {
             <li>What&apos;s worrying you, or what&apos;s already happened</li>
             <li>The best way and time to reach you</li>
           </ul>
+          <details className="help-drawer">
+            <summary>Not sure what to write? Open an example</summary>
+            <p>Copy this and change the details. It is only a starting point.</p>
+            <pre className="sample-note">{`Hi Via Protego,
+
+I'd like a free consultation about my home Wi-Fi and the kids' tablets.
+Nothing is broken. I just want it set up safely.
+Evenings after 6 work best.
+
+Thanks`}</pre>
+          </details>
           {hasContact() && (
             <>
               <h2>Something happening right now?</h2>
