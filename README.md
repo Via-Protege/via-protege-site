@@ -1,6 +1,6 @@
 # Storm Cellar Security website
 
-> A [Storm Cellar Security](https://github.com/Via-Protego) project. **Status:** in development.
+> A [Storm Cellar Security](https://github.com/Storm-Cellar-Security) project. **Status:** in development.
 
 The public site for Storm Cellar Security: Home, Services, Dorothy, About, Contact and Privacy. Static Next.js, exported to plain HTML.
 

@@ -14,7 +14,7 @@ This repo is the public website (static Next.js). It belongs to Storm Cellar Sec
 - Defensive work only. Never scan or test a system without its owner's documented permission.
 - Never commit passwords, API keys, `.env` files or personal data.
 - Never invent clients, prices, reviews, certifications or statistics.
-- Don't change `github.com/Via-Protego` links until the organization is renamed.
+- The GitHub organization is `github.com/Storm-Cellar-Security`.
 - All business details live in `site.config.ts`.
 - Keep `components/Logo.tsx` and `public/logo.svg` in sync.
 

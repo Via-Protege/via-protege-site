@@ -29,7 +29,7 @@ The owner picked "custom" implicitly by approving the design and asking Claude t
 - The logo is an SVG VP shield monogram with keyhole negative space, drawn from `brand/brand-identity.md`.
 - Brand colors: charcoal `#1C1C1E`, steel `#8E9BAE`, gold `#D4AF37` and off-white `#F5F2EA`. Fonts are Space Grotesk for headers and Inter for body, self-hosted via `next/font`.
 - A QR code PNG and SVG for the site's address is generated at build time from the settings file, for the business cards.
-- The repo is private: `Via-Protego/via-protego-site`. No deploy until the owner fills in their contact details and domain.
+- The repo is private: `Storm-Cellar-Security/via-protego-site`. No deploy until the owner fills in their contact details and domain.
 - Tests: Node's built-in test runner checks the exported HTML. Every page has a title and description, no internal link is broken, every image has alt text, and no page contains banned phrases from the guardrails.
 
 ## Left open (owner)
