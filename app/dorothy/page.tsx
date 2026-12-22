@@ -4,7 +4,7 @@ import { SampleChat } from "@/components/SampleChat";
 
 export const metadata: Metadata = {
   title: "Dorothy",
-  description: "Meet D.O.R.O.T.H.Y., Via Protego's AI security guardian: calm, plain-spoken defensive guidance for your digital home. Request early access.",
+  description: "Meet D.O.R.O.T.H.Y., Storm Cellar Security's AI security guardian: calm, plain-spoken defensive guidance for your digital home. Request early access.",
 };
 
 export default function Dorothy() {
@@ -21,7 +21,7 @@ export default function Dorothy() {
         <div className="wrap prose">
           <h2>Defensive Operations of Risk Ordinance with Threat Hunting for You</h2>
           <p>
-            Dorothy is the AI security guide Via Protego is building. She&apos;s designed to take questions like
+            Dorothy is the AI security guide Storm Cellar Security is building. She&apos;s designed to take questions like
             &ldquo;is this email a scam?&rdquo; or &ldquo;how do I lock down my router?&rdquo; and answer calmly, in
             plain language, with steps you can actually follow.
           </p>

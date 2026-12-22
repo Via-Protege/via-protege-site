@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Via Protego LLC is a defensive security, incident response and secure development firm guided by seven pillars, starting with defend, never attack.",
+  description: "Storm Cellar Security is a defensive cybersecurity, incident response and secure development firm guided by seven pillars, starting with defend, never attack.",
 };
 
 const PILLARS = [
@@ -20,21 +20,21 @@ export default function About() {
     <>
       <section className="page-head">
         <div className="wrap">
-          <p className="eyebrow">About Via Protego</p>
+          <p className="eyebrow">About Storm Cellar Security</p>
           <h1>Defense for the people</h1>
-          <p>Via Protego is Latin for &ldquo;the way of protection.&rdquo; We believe everyone deserves to be safe, and that safety should never be gatekept.</p>
+          <p>A storm cellar is built before the storm, and it&apos;s there when you need it. We think online safety should work the same way, for everyone.</p>
         </div>
       </section>
       <section className="section">
         <div className="wrap prose">
           <h2>Why we exist</h2>
           <p>
-            Most security help is built for big companies: expensive, full of jargon, and sold with fear. Via Protego
-            LLC exists for everyone else: homeowners, families, small-business owners and developers who deserve
+            Most security help is built for big companies: expensive, full of jargon, and sold with fear. Storm Cellar Security
+             exists for everyone else: homeowners, families, small-business owners and developers who deserve
             the same quality of protection without the condescension.
           </p>
           <p>
-            We offer defensive security consulting, incident response, and secure AI, application and web
+            We offer defensive cybersecurity consulting, incident response, and secure AI, application and web
             development. Every engagement follows the same promise: we inform, we never terrorize, and we leave you
             more capable than we found you.
           </p>

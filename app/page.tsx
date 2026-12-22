@@ -5,8 +5,8 @@ import { Logo } from "@/components/Logo";
 import { PathPicker } from "@/components/PathPicker";
 
 export const metadata: Metadata = {
-  title: { absolute: "Via Protego — The Way of Protection" },
-  description: "Calm, plain-spoken defensive security for homes, families, small businesses and developers. Book a free consultation.",
+  title: { absolute: "Storm Cellar Security — A safe place when things get stormy" },
+  description: "Calm, plain-spoken cybersecurity for homes, families, small businesses and developers. Book a free consultation.",
 };
 
 export default function Home() {
@@ -15,11 +15,11 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-layout">
           <div>
-            <p className="eyebrow">Via Protego · Defense for the people</p>
-            <h1>The Way of Protection.</h1>
+            <p className="eyebrow">Storm Cellar Security · Defense for the people</p>
+            <h1>A safe place when things get stormy.</h1>
             <p className="lede">
-              The same defensive practices big companies rely on, made for ordinary people: homeowners, families, small businesses and
-              developers. We explain everything, we never use fear, and you stay in control of your data and keys.
+              Calm, plain-spoken cybersecurity for homes, families, small businesses and developers. We explain everything,
+              we never use fear, and you stay in control of your data and keys.
             </p>
             <div className="hero-actions">
               <a className="button" href="#start">Find your starting point</a>

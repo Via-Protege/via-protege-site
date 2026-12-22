@@ -3,7 +3,7 @@ import { site } from "@/site.config";
 
 export const metadata: Metadata = {
   title: "Privacy",
-  description: "How Via Protego LLC handles the information you share through this website.",
+  description: "How Storm Cellar Security handles the information you share through this website.",
 };
 
 export default function Privacy() {

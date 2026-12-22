@@ -1,14 +1,16 @@
-# Via Protego website
+# Storm Cellar Security website
 
-The public site for Via Protego LLC: Home, Services, Dorothy, About, Contact and Privacy. Static Next.js, exported to plain HTML.
+> A [Storm Cellar Security](https://github.com/Via-Protego) project. **Status:** in development.
+
+The public site for Storm Cellar Security: Home, Services, Dorothy, About, Contact and Privacy. Static Next.js, exported to plain HTML.
 
 ## Before going live
 
 Edit **`site.config.ts`**. It's the only file with your details:
 
 ```ts
-domain: "viaprotego.com",        // your domain, no https://
-email: "hello@viaprotego.com",   // where consultation requests go
+domain: "stormcellarsecurity.com",        // your domain, no https://
+email: "hello@stormcellarsecurity.com",   // where consultation requests go
 phone: "",                        // optional
 serviceArea: "Tri-Cities, WA and remote",
 ```
@@ -40,3 +42,7 @@ The privacy page says the site has no analytics or tracking. If you turn on Verc
 - No fear tactics or "military-grade" clichés.
 
 The tests enforce a banned-phrase list (`tests/site.test.mjs`).
+
+---
+
+**Storm Cellar Security** · A safe place when things get stormy.

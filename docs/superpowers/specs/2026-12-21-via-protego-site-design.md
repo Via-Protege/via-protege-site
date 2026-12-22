@@ -1,9 +1,9 @@
-# Via Protego Website — Short Design
+# Storm Cellar Security Website — Short Design
 
 **Date:** 2026-12-21 · **Status:** Approved by owner ("run it!")
 
 ## Intent
-The public home of Via Protego LLC. It's where the brand develops, where customers land, and the address printed on business cards (made next, to match). It's not the card exchange and not the Stripe or Afterquery payout profile; the owner's GitHub profile covers that.
+The public home of Storm Cellar Security. It's where the brand develops, where customers land, and the address printed on business cards (made next, to match). It's not the card exchange and not the Stripe or Afterquery payout profile; the owner's GitHub profile covers that.
 
 ## Goals
 - A credible, on-brand site that a homeowner, family, small-business owner or developer understands in 10 seconds, ending in "Book a free consultation."
@@ -33,5 +33,5 @@ The owner picked "custom" implicitly by approving the design and asking Claude t
 - Tests: Node's built-in test runner checks the exported HTML. Every page has a title and description, no internal link is broken, every image has alt text, and no page contains banned phrases from the guardrails.
 
 ## Left open (owner)
-- Domain (for example `viaprotego.com`), a business email, a phone number (optional), and service area.
+- Domain (for example `stormcellarsecurity.com`), a business email, a phone number (optional), and service area.
 - Real services and any prices, when ready.
