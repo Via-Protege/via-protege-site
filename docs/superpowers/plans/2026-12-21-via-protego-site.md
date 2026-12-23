@@ -63,5 +63,5 @@
 - [ ] Commit: "Add output tests for links, metadata, accessibility and copy rules"
 
 ### Task 4: Publish the repo
-- [ ] Create a private `Storm-Cellar-Security/via-protego-site` repo and push.
+- [ ] Create a private `Via-Protege/via-protego-site` repo and push.
 - [ ] Final whole-branch review, then fix anything important, test-first.

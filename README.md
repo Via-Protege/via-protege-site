@@ -1,6 +1,6 @@
 # Via-Protege website
 
-> A [Via-Protege](https://github.com/Storm-Cellar-Security) project. **Status:** in development.
+> A [Via-Protege](https://github.com/Via-Protege) project. **Status:** in development.
 
 The public site for Via-Protege: Home, Services, Dorothy, About, Contact and Privacy. Static Next.js, exported to plain HTML.
 
