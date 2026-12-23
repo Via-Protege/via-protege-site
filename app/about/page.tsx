@@ -2,17 +2,17 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Storm Cellar Security is a defensive cybersecurity, incident response and secure development firm guided by seven pillars, starting with defend, never attack.",
+  description: "Via-Protege is a defensive cybersecurity, incident response and secure development firm guided by seven pillars, starting with defend, never attack.",
 };
 
 const PILLARS = [
-  ["Defend, never attack", "Defensive work only. We assess a system only with its owner's written permission, and we never build offensive tools."],
-  ["Power belongs to the people", "Protection for households and small businesses, not just big budgets. You own your data and your keys."],
-  ["Radical openness", "We share playbooks, explain our reasoning and show our work."],
-  ["We teach, not just protect", "Workshops, talks and plain explanations that leave people more capable."],
-  ["Truth over ego", "If we don't know, we say so. If we're wrong, we correct it openly."],
-  ["Forward thinking", "We watch where threats are heading so you're ready before they arrive."],
-  ["No master but the client", "Our loyalty is to our clients, within the law. No hidden agendas and no back doors."],
+  ["Defend, never attack", "We protect fiercely, but we never initiate harm. We assess a system only with its owner's written permission, and we never build offensive tools."],
+  ["Power belongs to the people", "We exist to serve, support and empower our clients, including households and small businesses. You own your data and your keys."],
+  ["Radical openness", "We communicate clearly, honestly and without hidden agendas. We explain our reasoning and show our work."],
+  ["We teach, not just protect", "We share knowledge freely and build confidence, not dependency. Knowledge is never gatekept."],
+  ["Truth over ego", "We choose facts over feelings and integrity over image. If we don't know, we say so. If we're wrong, we correct it openly."],
+  ["Forward thinking", "We design for tomorrow, anticipate change and adapt with care."],
+  ["Sovereignty by design", "Power and final authority stay with the client. Always. Our loyalty is to our clients, within the law, and we never build in back doors."],
 ];
 
 export default function About() {
@@ -20,16 +20,16 @@ export default function About() {
     <>
       <section className="page-head">
         <div className="wrap">
-          <p className="eyebrow">About Storm Cellar Security</p>
+          <p className="eyebrow">About Via-Protege</p>
           <h1>Defense for the people</h1>
-          <p>A storm cellar is built before the storm, and it&apos;s there when you need it. We think online safety should work the same way, for everyone.</p>
+          <p>Everyone deserves to be safe online. We show you the way, and you stay in charge.</p>
         </div>
       </section>
       <section className="section">
         <div className="wrap prose">
           <h2>Why we exist</h2>
           <p>
-            Most security help is built for big companies: expensive, full of jargon, and sold with fear. Storm Cellar Security
+            Most security help is built for big companies: expensive, full of jargon, and sold with fear. Via-Protege
              exists for everyone else: homeowners, families, small-business owners and developers who deserve
             the same quality of protection without the condescension.
           </p>

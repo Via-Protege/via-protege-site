@@ -3,20 +3,20 @@ import { test } from "node:test";
 import { normalizeDomain, parseConfigValue, telHref } from "../lib/format.mjs";
 
 test("normalizeDomain strips scheme, slashes and spaces", () => {
-  assert.equal(normalizeDomain(" https://StormCellarSecurity.com/ "), "stormcellarsecurity.com");
-  assert.equal(normalizeDomain("http://www.stormcellarsecurity.com"), "www.stormcellarsecurity.com");
+  assert.equal(normalizeDomain(" https://Your-Domain.com/ "), "your-domain.com");
+  assert.equal(normalizeDomain("http://www.your-domain.com"), "www.your-domain.com");
   assert.equal(normalizeDomain(""), "");
 });
 
 test("parseConfigValue accepts double, single and backtick quotes", () => {
   for (const q of ['"', "'", "`"]) {
-    assert.equal(parseConfigValue(`  domain: ${q}stormcellarsecurity.com${q}, // note`, "domain"), "stormcellarsecurity.com");
+    assert.equal(parseConfigValue(`  domain: ${q}your-domain.com${q}, // note`, "domain"), "your-domain.com");
   }
   assert.equal(parseConfigValue('domain: "",', "domain"), "");
 });
 
 test("parseConfigValue throws when the line exists but cannot be read", () => {
-  assert.throws(() => parseConfigValue("domain: stormcellarsecurity.com,", "domain"), /domain/);
+  assert.throws(() => parseConfigValue("domain: your-domain.com,", "domain"), /domain/);
 });
 
 test("telHref adds +1 to 10-digit US numbers", () => {

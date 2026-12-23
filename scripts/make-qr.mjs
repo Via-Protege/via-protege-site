@@ -16,7 +16,7 @@ if (!domain) {
   process.exit(0);
 }
 const url = `https://${domain}/`;
-const opts = { errorCorrectionLevel: "M", margin: 2, color: { dark: "#1C1C1Eff", light: "#FFFFFFff" } };
+const opts = { errorCorrectionLevel: "M", margin: 2, color: { dark: "#0D0814ff", light: "#FFFFFFff" } };
 writeFileSync(`${root}public/qr.svg`, await QRCode.toString(url, { ...opts, type: "svg" }));
 await QRCode.toFile(`${root}public/qr.png`, url, { ...opts, width: 1200 });
 console.log(`make-qr: wrote public/qr.svg and public/qr.png for ${url}`);

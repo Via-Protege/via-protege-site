@@ -5,7 +5,7 @@ import { hasContact, site } from "@/site.config";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Contact Storm Cellar Security to book a free security consultation or ask a question.",
+  description: "Contact Via-Protege to book a free security consultation or ask a question.",
 };
 
 export default function Contact() {
@@ -38,7 +38,7 @@ export default function Contact() {
           <details className="help-drawer">
             <summary>Not sure what to write? Open an example</summary>
             <p>Copy this and change the details. It is only a starting point.</p>
-            <pre className="sample-note">{`Hi Storm Cellar Security,
+            <pre className="sample-note">{`Hi Via-Protege,
 
 I'd like a free consultation about my home Wi-Fi and the kids' tablets.
 Nothing is broken. I just want it set up safely.

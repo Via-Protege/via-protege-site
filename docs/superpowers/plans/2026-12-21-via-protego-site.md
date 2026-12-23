@@ -1,8 +1,8 @@
-# Storm Cellar Security Website Implementation Plan
+# Via-Protege Website Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: superpowers:executing-plans. Steps use checkbox (`- [ ]`) syntax.
 
-**Goal:** A static, on-brand Storm Cellar Security site (Home, Services, Dorothy, About, Contact, Privacy) ready to deploy once the owner adds a domain and contact details.
+**Goal:** A static, on-brand Via-Protege site (Home, Services, Dorothy, About, Contact, Privacy) ready to deploy once the owner adds a domain and contact details.
 
 **Architecture:** Next.js App Router with `output: "export"`. All copy lives in page files, and owner details live in `site.config.ts`. A Node test suite inspects `out/` after `next build`.
 
@@ -30,12 +30,12 @@
 **Files:** `package.json`, `tsconfig.json`, `next.config.mjs`, `site.config.ts`, `app/layout.tsx`, `app/globals.css`, `components/Logo.tsx`, `components/Header.tsx`, `components/Footer.tsx`, `public/logo.svg`, `.gitignore`, `README.md`
 
 **Interfaces:**
-- Produces `site` from `site.config.ts`: `{ name: "Storm Cellar Security", legalName: "Storm Cellar Security", tagline: "The Way of Protection.", domain: string, email: string, phone: string, serviceArea: string }`. Owner values default to `""`.
+- Produces `site` from `site.config.ts`: `{ name: "Via-Protege", legalName: "Via-Protege", tagline: "The Way of Protection.", domain: string, email: string, phone: string, serviceArea: string }`. Owner values default to `""`.
 - Produces `hasContact(): boolean`, which is true only when `site.email` is non-empty.
 
 - [ ] Scaffold with the Dorothy-matching versions. Run `npm install` and check that `npx next build` succeeds on a placeholder home page.
 - [ ] Build the layout: skip link, header (logo and nav: Services, Dorothy, About, Contact), and footer (legal name, tagline, Privacy link, year).
-- [ ] Commit: "Scaffold Storm Cellar Security site with brand system and layout"
+- [ ] Commit: "Scaffold Via-Protege site with brand system and layout"
 
 ### Task 2: Pages and QR code
 **Files:** `app/page.tsx`, `app/services/page.tsx`, `app/dorothy/page.tsx`, `app/about/page.tsx`, `app/contact/page.tsx`, `app/privacy/page.tsx`, `components/ContactLink.tsx`, `scripts/make-qr.mjs`

@@ -6,9 +6,9 @@ export function Header() {
   return (
     <header className="site-header">
       <div className="wrap header-inner">
-        <Link href="/" className="brand" aria-label="Storm Cellar Security home">
+        <Link href="/" className="brand" aria-label="Via-Protege home">
           <Logo />
-          <span className="brand-name">Storm Cellar Security</span>
+          <span className="brand-name">Via-Protege</span>
         </Link>
         <nav aria-label="Main">
           <NavLinks />

@@ -111,7 +111,7 @@ test("privacy promises respect legal record-keeping", () => {
 test("gold eyebrow is not used on light bands", () => {
   const css = readFileSync(join(root, "app/globals.css"), "utf8");
   assert.match(css, /\.band-white \.eyebrow[^{]*\{[^}]*color:\s*var\(--muted\)/);
-  assert.match(css, /:focus-visible\s*\{[^}]*box-shadow:[^}]*var\(--charcoal\)/);
+  assert.match(css, /:focus-visible\s*\{[^}]*box-shadow:[^}]*var\(--night\)/);
 });
 
 test("no prices or invented claims", () => {

@@ -11,7 +11,7 @@ const grotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-head" });
 
 export const metadata: Metadata = {
   ...(siteUrl() ? { metadataBase: new URL(siteUrl()) } : {}),
-  title: { default: "Storm Cellar Security — A safe place when things get stormy", template: "%s · Storm Cellar Security" },
+  title: { default: "Via-Protege — We Are The Path", template: "%s · Via-Protege" },
   description: "Calm, plain-spoken cybersecurity for homes, families, small businesses and developers.",
   icons: { icon: "/logo.svg" },
 };

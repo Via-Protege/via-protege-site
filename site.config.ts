@@ -5,16 +5,16 @@ import { normalizeDomain } from "./lib/format.mjs";
  * Leave a value as "" and the site shows "coming soon" instead of a broken link.
  */
 export const site = {
-  name: "Storm Cellar Security",
-  legalName: "Storm Cellar Security",
-  tagline: "A safe place when things get stormy.",
-  domain: "", // e.g. "stormcellarsecurity.com" (no https://)
-  email: "", // e.g. "hello@stormcellarsecurity.com"
+  name: "Via-Protege",
+  legalName: "Via-Protege",
+  tagline: "We Are The Path.",
+  domain: "", // e.g. "your-domain.com" (no https://)
+  email: "", // e.g. "hello@your-domain.com"
   phone: "", // optional, e.g. "(509) 555-0123"
   serviceArea: "", // e.g. "Tri-Cities, WA and remote"
 };
 
-/** "https://stormcellarsecurity.com" once a domain is set, otherwise "". */
+/** "https://your-domain.com" once a domain is set, otherwise "". */
 export function siteUrl(): string {
   const d = normalizeDomain(site.domain);
   return d ? `https://${d}` : "";

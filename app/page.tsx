@@ -5,7 +5,7 @@ import { Logo } from "@/components/Logo";
 import { PathPicker } from "@/components/PathPicker";
 
 export const metadata: Metadata = {
-  title: { absolute: "Storm Cellar Security — A safe place when things get stormy" },
+  title: { absolute: "Via-Protege — We Are The Path" },
   description: "Calm, plain-spoken cybersecurity for homes, families, small businesses and developers. Book a free consultation.",
 };
 
@@ -15,8 +15,8 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-layout">
           <div>
-            <p className="eyebrow">Storm Cellar Security · Defense for the people</p>
-            <h1>A safe place when things get stormy.</h1>
+            <p className="eyebrow">Via-Protege · Defense for the people</p>
+            <h1>We Are The Path.</h1>
             <p className="lede">
               Calm, plain-spoken cybersecurity for homes, families, small businesses and developers. We explain everything,
               we never use fear, and you stay in control of your data and keys.

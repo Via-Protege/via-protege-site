@@ -4,7 +4,7 @@ import { ServiceBrowser } from "@/components/ServiceBrowser";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Security checkups, incident response, secure web and app development, and security education from Storm Cellar Security. Free consultation, quoted per project.",
+  description: "Security checkups, incident response, secure web and app development, and security education from Via-Protege. Free consultation, quoted per project.",
 };
 
 export default function Services() {

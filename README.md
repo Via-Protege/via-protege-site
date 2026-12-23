@@ -1,16 +1,16 @@
-# Storm Cellar Security website
+# Via-Protege website
 
-> A [Storm Cellar Security](https://github.com/Storm-Cellar-Security) project. **Status:** in development.
+> A [Via-Protege](https://github.com/Storm-Cellar-Security) project. **Status:** in development.
 
-The public site for Storm Cellar Security: Home, Services, Dorothy, About, Contact and Privacy. Static Next.js, exported to plain HTML.
+The public site for Via-Protege: Home, Services, Dorothy, About, Contact and Privacy. Static Next.js, exported to plain HTML.
 
 ## Before going live
 
 Edit **`site.config.ts`**. It's the only file with your details:
 
 ```ts
-domain: "stormcellarsecurity.com",        // your domain, no https://
-email: "hello@stormcellarsecurity.com",   // where consultation requests go
+domain: "your-domain.com",        // your domain, no https://
+email: "hello@your-domain.com",   // where consultation requests go
 phone: "",                        // optional
 serviceArea: "Tri-Cities, WA and remote",
 ```
@@ -45,4 +45,4 @@ The tests enforce a banned-phrase list (`tests/site.test.mjs`).
 
 ---
 
-**Storm Cellar Security** · A safe place when things get stormy.
+**Via-Protege** · We Are The Path.
