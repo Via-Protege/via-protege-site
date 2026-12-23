@@ -1,0 +1,87 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ContactLink } from "@/components/ContactLink";
+import { Logo } from "@/components/Logo";
+import { PathPicker } from "@/components/PathPicker";
+
+export const metadata: Metadata = {
+  title: { absolute: "Via-Protege — We Are The Path" },
+  description: "Calm, plain-spoken cybersecurity for homes, families, small businesses and developers. Book a free consultation.",
+};
+
+export default function Home() {
+  return (
+    <>
+      <section className="hero">
+        <div className="wrap hero-layout">
+          <div>
+            <p className="eyebrow">Via-Protege · Defense for the people</p>
+            <h1>We Are The Path.</h1>
+            <p className="lede">
+              Calm, plain-spoken cybersecurity for homes, families, small businesses and developers. We explain everything,
+              we never use fear, and you stay in control of your data and keys.
+            </p>
+            <div className="hero-actions">
+              <a className="button" href="#start">Find your starting point</a>
+              <Link className="button-ghost" href="/services/">See our services</Link>
+            </div>
+            <ol className="steps">
+              <li><a href="#start"><span>1</span>Pick what fits</a></li>
+              <li><Link href="/services/"><span>2</span>See the work</Link></li>
+              <li><Link href="/contact/"><span>3</span>Book a free talk</Link></li>
+            </ol>
+          </div>
+          <div className="hero-mark" aria-hidden="true">
+            <Logo size={168} />
+          </div>
+        </div>
+      </section>
+
+      <section className="section" id="start">
+        <div className="wrap">
+          <div className="section-head">
+            <h2>Who we protect</h2>
+            <p>Safety shouldn&apos;t be sold only to those who can afford it. Pick the path that sounds like you. The details switch right here.</p>
+          </div>
+          <PathPicker />
+        </div>
+      </section>
+
+      <section className="section band-dark">
+        <div className="wrap">
+          <div className="section-head">
+            <p className="eyebrow">How we work</p>
+            <h2>We watch. We teach. We defend.</h2>
+          </div>
+          <div className="grid">
+            <article className="card"><h3>Defend, never attack</h3><p>Defensive work only. We assess a system only with its owner&apos;s written permission.</p></article>
+            <article className="card"><h3>We teach, not just protect</h3><p>Every engagement leaves you more capable than before, with clear notes and steps you can follow yourself.</p></article>
+            <article className="card"><h3>You own everything</h3><p>Your data, your passwords, your keys. We never hold them hostage, and we never build in back doors.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section className="section band-white">
+        <div className="wrap">
+          <div className="section-head">
+            <p className="eyebrow">Meet Dorothy · Coming soon</p>
+            <h2>A calm guardian, built for you</h2>
+            <p>
+              D.O.R.O.T.H.Y. (Defensive Operations of Risk Ordinance with Threat Hunting for You) is the AI security
+              guide we&apos;re building. She&apos;ll answer your questions in plain language and walk you through what to do next.
+            </p>
+          </div>
+          <Link className="button" href="/dorothy/#sample">Try a sample question</Link>
+        </div>
+      </section>
+
+      <section className="section cta">
+        <div className="wrap">
+          <h2>Not sure where to start?</h2>
+          <p>Tell us what worries you. The first conversation is free, and you&apos;ll leave with clear next steps either way.</p>
+          <ContactLink subject="Free consultation request">Book a free consultation</ContactLink>
+        </div>
+      </section>
+    </>
+  );
+}
