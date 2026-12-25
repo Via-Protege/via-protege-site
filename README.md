@@ -26,11 +26,22 @@ npm test        # build, then check links, titles, accessibility and copy rules
 npm run build   # static site in out/
 ```
 
-## Deploy (free)
+## Deploy (Cloudflare Workers)
 
-**Vercel:** import this repo at vercel.com/new, keep the defaults, deploy. Then go to Settings → Domains, add your domain, and copy the DNS records it shows into your domain registrar.
+`cloudflare.config.ts` sets the Worker name and domains. The first deploy creates the DNS records and HTTPS certificates for `via-protege.com` and `www`. If you change the domain, change it there and in `site.config.ts`.
 
-**Cloudflare Pages:** connect the repo. Set the build command to `npm run build`, the output folder to `out`, and the environment variable `NODE_VERSION=22`. Then add your custom domain.
+**Automatic, from GitHub (recommended):** in the Cloudflare dashboard, go to Workers & Pages → Create application and import this repo. Use these settings:
+
+- Worker name: `via-protege-site`
+- Production branch: `main`
+- Build command: `npm test`
+- Deploy command: `npx cf deploy ./out`
+
+**From your computer:** needs Node 22.19 or newer. Run `npx cf auth login` once, then `npm run deploy`.
+
+**Once, after the first deploy:** in the dashboard, open the domain → SSL/TLS → Edge Certificates and turn on **Always Use HTTPS**.
+
+Security headers are in `public/_headers`. If you add an outside script, font or form, the Content-Security-Policy there will block it until you allow it.
 
 ## Privacy page
 
