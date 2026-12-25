@@ -54,8 +54,8 @@ export default function Home() {
             <h2>We watch. We teach. We defend.</h2>
           </div>
           <div className="grid">
-            <article className="card"><h3>Defend, never attack</h3><p>Defensive work only. We assess a system only with its owner&apos;s written permission.</p></article>
-            <article className="card"><h3>We teach, not just protect</h3><p>Every engagement leaves you more capable than before, with clear notes and steps you can follow yourself.</p></article>
+            <article className="card"><h3>Defend, Never Attack</h3><p>Defensive work only. We assess a system only with its owner&apos;s written permission.</p></article>
+            <article className="card"><h3>We Teach, Not Just Protect</h3><p>Every engagement leaves you more capable than before, with clear notes and steps you can follow yourself.</p></article>
             <article className="card"><h3>You own everything</h3><p>Your data, your passwords, your keys. We never hold them hostage, and we never build in back doors.</p></article>
           </div>
         </div>
@@ -67,8 +67,8 @@ export default function Home() {
             <p className="eyebrow">Meet Dorothy · Coming soon</p>
             <h2>A calm guardian, built for you</h2>
             <p>
-              D.O.R.O.T.H.Y. (Defensive Operations of Risk Ordinance with Threat Hunting for You) is the AI security
-              guide we&apos;re building. She&apos;ll answer your questions in plain language and walk you through what to do next.
+              Dorothy is the local-first AI guardian we&apos;re building. She&apos;s being designed to run on your own
+              hardware, answer your questions in plain language, and walk you through what to do next.
             </p>
           </div>
           <Link className="button" href="/dorothy/#sample">Try a sample question</Link>

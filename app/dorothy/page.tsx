@@ -4,7 +4,7 @@ import { SampleChat } from "@/components/SampleChat";
 
 export const metadata: Metadata = {
   title: "Dorothy",
-  description: "Meet D.O.R.O.T.H.Y., Via-Protege's AI security guardian: calm, plain-spoken defensive guidance for your digital home. Request early access.",
+  description: "Meet Dorothy, Via-Protege's local-first AI guardian: calm, plain-spoken defensive guidance that stays on your own hardware. Request early access.",
 };
 
 export default function Dorothy() {
@@ -14,19 +14,21 @@ export default function Dorothy() {
         <div className="wrap">
           <p className="eyebrow">Coming soon</p>
           <h1>Meet Dorothy</h1>
-          <p>Dorothy&apos;s whole journey was about finding her way home safely. D.O.R.O.T.H.Y. brings your digital home safely through the storm.</p>
+          <p>A local-first AI guardian for your household. Calm, competent, and on your side.</p>
         </div>
       </section>
       <section className="section">
         <div className="wrap prose">
-          <h2>Defensive Operations of Risk Ordinance with Threat Hunting for You</h2>
+          <h2>Built to guard your home, not to watch it</h2>
           <p>
-            Dorothy is the AI security guide Via-Protege is building. She&apos;s designed to take questions like
+            Dorothy is the AI guardian Via-Protege is building. She&apos;s designed to take questions like
             &ldquo;is this email a scam?&rdquo; or &ldquo;how do I lock down my router?&rdquo; and answer calmly, in
             plain language, with steps you can actually follow.
           </p>
           <ul className="checks">
-            <li>Defensive guidance only. Dorothy will never help attack anyone.</li>
+            <li>Local-first by design. Dorothy is being built so all processing stays on your own hardware.</li>
+            <li>Defends your household and never initiates harm. Dorothy will never help attack anyone.</li>
+            <li>Teaches without gatekeeping, so you understand what she suggests and why.</li>
             <li>Explains every technical term the first time she uses it.</li>
             <li>Honest about uncertainty, and tells you how to check the facts yourself.</li>
             <li>Never pretends to be human.</li>
