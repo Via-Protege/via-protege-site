@@ -4,7 +4,7 @@ This repo is the public website (static Next.js). It belongs to Via-Protege (for
 
 ## Brand
 - Write the name as "Via-Protege", without "LLC".
-- Use `via-protege` for file and package names. No domain has been chosen yet, so don't invent one.
+- Use `via-protege` for file and package names. The domain is `via-protege.com`.
 - Tagline: "We Are The Path."
 - The AI guide keeps the name DOROTHY. She never pretends to be human.
 - Monogram: VP.
