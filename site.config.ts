@@ -9,7 +9,7 @@ export const site = {
   legalName: "Via-Protege",
   tagline: "We Are The Path.",
   domain: "via-protege.com",
-  email: "", // e.g. "hello@your-domain.com"
+  email: "hello@via-protege.com",
   phone: "", // optional, e.g. "(509) 555-0123"
   serviceArea: "", // e.g. "Tri-Cities, WA and remote"
 };
