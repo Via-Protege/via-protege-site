@@ -6,15 +6,14 @@ The public site for Via-Protege: Home, Services, Dorothy, About, Contact and Pri
 
 ## Before going live
 
-Edit **`site.config.ts`**. It's the only file with your details. The domain is already set to `via-protege.com`. Still to fill in:
+Your details live in **`site.config.ts`**. The domain and contact email are already set. Still to fill in, both optional:
 
 ```ts
-email: "",        // where consultation requests go
-phone: "",        // optional
+phone: "",
 serviceArea: "",  // e.g. "Tri-Cities, WA"
 ```
 
-Until `email` is set, every "Book a consultation" button shows "Contact details coming soon" instead of a broken link. Each build writes `public/qr.svg` and `public/qr.png`, a QR code for the site to use on business cards.
+If `email` is ever left empty, every "Book a consultation" button shows "Contact details coming soon" instead of a broken link. Each build writes `public/qr.svg` and `public/qr.png`, a QR code for the site to use on business cards.
 
 ## Commands
 
@@ -25,9 +24,22 @@ npm test        # build, then check links, titles, accessibility and copy rules
 npm run build   # static site in out/
 ```
 
-## Deploy (Cloudflare Pages, free)
+## Deploy (Cloudflare Workers)
 
-Connect this repo in Cloudflare Pages. Set the build command to `npm run build`, the output folder to `out`, and the environment variable `NODE_VERSION=22`. Then add `via-protege.com` as the custom domain.
+`cloudflare.config.ts` sets the Worker name and domains. The first deploy creates the DNS records and HTTPS certificates for `via-protege.com` and `www`. If you change the domain, change it there and in `site.config.ts`.
+
+**Automatic, from GitHub (recommended):** in the Cloudflare dashboard, go to Workers & Pages → Create application and import this repo. Use these settings:
+
+- Worker name: `via-protege-site`
+- Production branch: `main`
+- Build command: `npm test`
+- Deploy command: `npx cf deploy ./out`
+
+**From your computer:** needs Node 22.19 or newer. Run `npx cf auth login` once, then `npm run deploy`.
+
+**Once, after the first deploy:** in the dashboard, open the domain → SSL/TLS → Edge Certificates and turn on **Always Use HTTPS**.
+
+Security headers are in `public/_headers`. If you add an outside script, font or form, the Content-Security-Policy there will block it until you allow it.
 
 ## Privacy page
 

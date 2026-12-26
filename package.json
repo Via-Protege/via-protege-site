@@ -2,11 +2,13 @@
   "name": "via-protege-site",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev",
     "prebuild": "node scripts/make-qr.mjs",
     "build": "next build",
-    "test": "npm run build && node --test tests/*.test.mjs"
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "deploy": "npm test && cf deploy ./out"
   },
   "dependencies": {
     "next": "^16.5.3",
@@ -17,6 +19,7 @@
     "@types/node": "^22",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "cf": "^1.4.0",
     "qrcode": "^1.5.4",
     "typescript": "^5"
   }

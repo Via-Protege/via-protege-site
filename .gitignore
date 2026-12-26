@@ -1,6 +1,7 @@
 node_modules/
 .next/
 out/
+.cloudflare/
 .superpowers/
 *.tsbuildinfo
 next-env.d.ts

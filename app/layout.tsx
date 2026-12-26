@@ -10,7 +10,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-body" });
 const grotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-head" });
 
 export const metadata: Metadata = {
-  ...(siteUrl() ? { metadataBase: new URL(siteUrl()) } : {}),
+  ...(siteUrl() ? { metadataBase: new URL(siteUrl()), alternates: { canonical: "./" } } : {}),
   title: { default: "Via-Protege — We Are The Path", template: "%s · Via-Protege" },
   description: "Calm, plain-spoken cybersecurity for homes, families, small businesses and developers.",
   icons: { icon: "/logo.svg" },
