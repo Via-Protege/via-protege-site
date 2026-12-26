@@ -6,13 +6,13 @@ export const metadata: Metadata = {
 };
 
 const PILLARS = [
-  ["Defend, never attack", "We protect fiercely, but we never initiate harm. We assess a system only with its owner's written permission, and we never build offensive tools."],
-  ["Power belongs to the people", "We exist to serve, support and empower our clients, including households and small businesses. You own your data and your keys."],
-  ["Radical openness", "We communicate clearly, honestly and without hidden agendas. We explain our reasoning and show our work."],
-  ["We teach, not just protect", "We share knowledge freely and build confidence, not dependency. Knowledge is never gatekept."],
-  ["Truth over ego", "We choose facts over feelings and integrity over image. If we don't know, we say so. If we're wrong, we correct it openly."],
-  ["Forward thinking", "We design for tomorrow, anticipate change and adapt with care."],
-  ["Sovereignty by design", "Power and final authority stay with the client. Always. Our loyalty is to our clients, within the law, and we never build in back doors."],
+  ["Defend, Never Attack", "We protect fiercely, but we never initiate harm."],
+  ["Power Belongs to the People", "We exist to serve, support, and empower our clients."],
+  ["Radical Openness", "We communicate clearly, honestly, and without hidden agendas."],
+  ["We Teach, Not Just Protect", "We share knowledge freely and build confidence, not dependency. Knowledge is never gatekept."],
+  ["Truth Over Ego", "We choose facts over feelings and integrity over image."],
+  ["Forward Thinking", "We design for tomorrow, anticipate change, and adapt with care."],
+  ["Sovereignty by Design", "Power and final authority stay with the client. Always."],
 ];
 
 export default function About() {

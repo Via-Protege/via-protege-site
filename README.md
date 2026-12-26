@@ -6,16 +6,14 @@ The public site for Via-Protege: Home, Services, Dorothy, About, Contact and Pri
 
 ## Before going live
 
-Edit **`site.config.ts`**. It's the only file with your details:
+Your details live in **`site.config.ts`**. The domain and contact email are already set. Still to fill in, both optional:
 
 ```ts
-domain: "your-domain.com",        // your domain, no https://
-email: "hello@your-domain.com",   // where consultation requests go
-phone: "",                        // optional
-serviceArea: "Tri-Cities, WA and remote",
+phone: "",
+serviceArea: "",  // e.g. "Tri-Cities, WA"
 ```
 
-Until `email` is set, every "Book a consultation" button shows "Contact details coming soon" instead of a broken link. Once `domain` is set, each build writes `public/qr.svg` and `public/qr.png`, a QR code for your site to use on business cards.
+If `email` is ever left empty, every "Book a consultation" button shows "Contact details coming soon" instead of a broken link. Each build writes `public/qr.svg` and `public/qr.png`, a QR code for the site to use on business cards.
 
 ## Commands
 
@@ -45,14 +43,15 @@ Security headers are in `public/_headers`. If you add an outside script, font or
 
 ## Privacy page
 
-The privacy page says the site has no analytics or tracking. If you turn on Vercel Analytics, Cloudflare Web Analytics or similar, update `app/privacy/page.tsx` first.
+The privacy page says the site has no analytics or tracking. If you turn on Cloudflare Web Analytics or similar, update `app/privacy/page.tsx` first.
 
 ## Copy rules
 
 - No prices, testimonials, statistics or certifications that aren't real.
 - No fear tactics or "military-grade" clichés.
+- No retired brand names, and never "LLC".
 
-The tests enforce a banned-phrase list (`tests/site.test.mjs`).
+The tests enforce a banned-phrase list and a retired-name list (`tests/site.test.mjs`).
 
 ---
 

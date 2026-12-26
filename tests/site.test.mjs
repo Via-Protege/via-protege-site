@@ -11,6 +11,8 @@ const OUT = join(root, "out");
 const PAGES = ["index.html", "services/index.html", "dorothy/index.html", "about/index.html",
   "contact/index.html", "privacy/index.html"];
 const BANNED = ["enterprise-grade", "military-grade", "hackers are coming", "government-approved", "guaranteed secure", "100% secure"];
+// Retired brand names and wording (lowercase). The business is not an LLC.
+const RETIRED = ["via protego", "d.o.r.o.t.h.y", "no master but the client", "storm cellar"];
 
 const html = (p) => readFileSync(join(OUT, p), "utf8");
 const ENTITIES = { "&#x27;": "'", "&#39;": "'", "&quot;": '"', "&amp;": "&", "&lt;": "<", "&gt;": ">", "&nbsp;": " " };
@@ -63,6 +65,14 @@ test("no banned phrases", () => {
   for (const p of PAGES) {
     const t = text(html(p)).toLowerCase();
     for (const b of BANNED) assert.ok(!t.includes(b), `${p}: contains "${b}"`);
+  }
+});
+
+test("no retired brand names or LLC", () => {
+  for (const p of allHtml()) {
+    const t = text(html(p));
+    for (const r of RETIRED) assert.ok(!t.toLowerCase().includes(r), `${p}: contains retired name "${r}"`);
+    assert.ok(!/\bLLC\b/i.test(t), `${p}: contains "LLC"`);
   }
 });
 
